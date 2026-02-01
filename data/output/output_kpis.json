@@ -1,0 +1,197 @@
+{
+  "run_id": "413D5353",
+  "generated_at": "2026-02-01T18:25:20.764688",
+  "filters": {
+    "line": "ALL",
+    "start_date": null,
+    "end_date": null
+  },
+  "oee": {
+    "planned_time_min": 28599,
+    "operating_time_min": 27424,
+    "unplanned_downtime_min": 1175,
+    "total_count": 20104,
+    "good_count": 19966,
+    "availability_pct": 95.89,
+    "performance_pct": NaN,
+    "quality_pct": 99.31,
+    "oee_pct": NaN
+  },
+  "mttr_mtbf": {
+    "mttr_min": 32.81,
+    "mtbf_min": 799.84,
+    "failure_count": 31,
+    "total_repair_time_min": 1017
+  },
+  "top_downtime_reasons": [
+    {
+      "reason_code": "RC-001",
+      "total_duration_min": 395,
+      "occurrence_count": 10,
+      "duration_pct": 26.25,
+      "reason_name": "Mechanical Failure",
+      "category": "Equipment",
+      "cumulative_pct": 26.25
+    },
+    {
+      "reason_code": "RC-002",
+      "total_duration_min": 235,
+      "occurrence_count": 7,
+      "duration_pct": 15.61,
+      "reason_name": "Electrical Issue",
+      "category": "Equipment",
+      "cumulative_pct": 41.86
+    },
+    {
+      "reason_code": "RC-005",
+      "total_duration_min": 210,
+      "occurrence_count": 6,
+      "duration_pct": 13.95,
+      "reason_name": "Sensor Malfunction",
+      "category": "Equipment",
+      "cumulative_pct": 55.81
+    },
+    {
+      "reason_code": "RC-007",
+      "total_duration_min": 160,
+      "occurrence_count": 4,
+      "duration_pct": 10.63,
+      "reason_name": "PLC Error",
+      "category": "Equipment",
+      "cumulative_pct": 66.44
+    },
+    {
+      "reason_code": "RC-009",
+      "total_duration_min": 135,
+      "occurrence_count": 3,
+      "duration_pct": 8.97,
+      "reason_name": "Hydraulic Leak",
+      "category": "Equipment",
+      "cumulative_pct": 75.41
+    }
+  ],
+  "supplier_performance": {
+    "overall_on_time_pct": 60.0,
+    "avg_delay_days": 1.88,
+    "total_deliveries": 20,
+    "on_time_deliveries": 12,
+    "supplier_count": 6,
+    "top_delayed_suppliers": [
+      {
+        "supplier_id": "SUP-004",
+        "supplier_name": "Delta Precision Inc",
+        "avg_delay_days": 2.3333333333333335,
+        "on_time_pct": 0.0
+      },
+      {
+        "supplier_id": "SUP-005",
+        "supplier_name": "Epsilon Parts SA",
+        "avg_delay_days": 2.0,
+        "on_time_pct": 0.0
+      },
+      {
+        "supplier_id": "SUP-006",
+        "supplier_name": "Zeta Industrial AG",
+        "avg_delay_days": 0.5,
+        "on_time_pct": 50.0
+      },
+      {
+        "supplier_id": "SUP-002",
+        "supplier_name": "Beta Manufacturing Ltd",
+        "avg_delay_days": 0.25,
+        "on_time_pct": 75.0
+      },
+      {
+        "supplier_id": "SUP-001",
+        "supplier_name": "Alpha Components GmbH",
+        "avg_delay_days": 0.0,
+        "on_time_pct": 100.0
+      }
+    ],
+    "best_performers": [
+      {
+        "supplier_id": "SUP-001",
+        "supplier_name": "Alpha Components GmbH",
+        "on_time_pct": 100.0,
+        "avg_quality_score": 98.725
+      },
+      {
+        "supplier_id": "SUP-003",
+        "supplier_name": "Gamma Electronics SpA",
+        "on_time_pct": 100.0,
+        "avg_quality_score": 99.225
+      },
+      {
+        "supplier_id": "SUP-002",
+        "supplier_name": "Beta Manufacturing Ltd",
+        "on_time_pct": 75.0,
+        "avg_quality_score": 97.725
+      },
+      {
+        "supplier_id": "SUP-006",
+        "supplier_name": "Zeta Industrial AG",
+        "on_time_pct": 50.0,
+        "avg_quality_score": 98.85
+      },
+      {
+        "supplier_id": "SUP-004",
+        "supplier_name": "Delta Precision Inc",
+        "on_time_pct": 0.0,
+        "avg_quality_score": 94.60000000000001
+      }
+    ]
+  },
+  "weekly_trends": [
+    {
+      "year": 2025,
+      "week": 2,
+      "week_start": "2025-01-06",
+      "week_end": "2025-01-10",
+      "orders_count": 15,
+      "total_produced": 7554,
+      "planned_time_min": 10217,
+      "operating_time_min": 9957,
+      "unplanned_downtime_min": 260,
+      "total_count": 7554,
+      "good_count": 7384,
+      "availability_pct": 97.46,
+      "performance_pct": 16.92,
+      "quality_pct": 97.75,
+      "oee_pct": 16.12
+    },
+    {
+      "year": 2025,
+      "week": 3,
+      "week_start": "2025-01-13",
+      "week_end": "2025-01-17",
+      "orders_count": 15,
+      "total_produced": 7485,
+      "planned_time_min": 10674,
+      "operating_time_min": 10319,
+      "unplanned_downtime_min": 355,
+      "total_count": 7485,
+      "good_count": 7290,
+      "availability_pct": 96.67,
+      "performance_pct": 16.96,
+      "quality_pct": 97.39,
+      "oee_pct": 15.97
+    },
+    {
+      "year": 2025,
+      "week": 4,
+      "week_start": "2025-01-20",
+      "week_end": "2025-01-23",
+      "orders_count": 11,
+      "total_produced": 5065,
+      "planned_time_min": 7708,
+      "operating_time_min": 7423,
+      "unplanned_downtime_min": 285,
+      "total_count": 5065,
+      "good_count": 5292,
+      "availability_pct": 96.3,
+      "performance_pct": NaN,
+      "quality_pct": 104.48,
+      "oee_pct": NaN
+    }
+  ]
+}

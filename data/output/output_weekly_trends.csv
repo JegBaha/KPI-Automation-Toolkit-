@@ -1,0 +1,4 @@
+year,week,week_start,week_end,orders_count,total_produced,planned_time_min,operating_time_min,unplanned_downtime_min,total_count,good_count,availability_pct,performance_pct,quality_pct,oee_pct
+2025,2,2025-01-06,2025-01-10,15,7554,10217,9957,260,7554,7384,97.46,16.92,97.75,16.12
+2025,3,2025-01-13,2025-01-17,15,7485,10674,10319,355,7485,7290,96.67,16.96,97.39,15.97
+2025,4,2025-01-20,2025-01-23,11,5065,7708,7423,285,5065,5292,96.3,,104.48,

@@ -1,0 +1,6 @@
+reason_code,total_duration_min,occurrence_count,duration_pct,reason_name,category,cumulative_pct
+RC-001,395,10,26.25,Mechanical Failure,Equipment,26.25
+RC-002,235,7,15.61,Electrical Issue,Equipment,41.86
+RC-005,210,6,13.95,Sensor Malfunction,Equipment,55.81
+RC-007,160,4,10.63,PLC Error,Equipment,66.44
+RC-009,135,3,8.97,Hydraulic Leak,Equipment,75.41

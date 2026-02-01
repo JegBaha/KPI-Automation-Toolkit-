@@ -1,0 +1,9 @@
+metric,value,unit
+OEE,,%
+Availability,95.89,%
+Performance,,%
+Quality,99.31,%
+MTTR,32.81,min
+MTBF,799.84,min
+Failure_Count,31.0,count
+Supplier_OnTime,60.0,%

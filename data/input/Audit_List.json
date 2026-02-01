@@ -1,0 +1,106 @@
+{
+  "audit_metadata": {
+    "version": "1.0",
+    "last_updated": "2025-01-23",
+    "created_by": "Quality Department"
+  },
+  "audit_checklist": [
+    {
+      "audit_id": "AUD-001",
+      "category": "Safety",
+      "item": "Emergency stop buttons functional",
+      "frequency": "Daily",
+      "responsible": "Line Operator",
+      "status": "Completed",
+      "last_check": "2025-01-23"
+    },
+    {
+      "audit_id": "AUD-002",
+      "category": "Safety",
+      "item": "PPE compliance verified",
+      "frequency": "Daily",
+      "responsible": "Shift Supervisor",
+      "status": "Completed",
+      "last_check": "2025-01-23"
+    },
+    {
+      "audit_id": "AUD-003",
+      "category": "Quality",
+      "item": "Calibration certificates valid",
+      "frequency": "Weekly",
+      "responsible": "Quality Engineer",
+      "status": "Pending",
+      "last_check": "2025-01-17"
+    },
+    {
+      "audit_id": "AUD-004",
+      "category": "Quality",
+      "item": "First-piece inspection documented",
+      "frequency": "Per Shift",
+      "responsible": "Quality Inspector",
+      "status": "Completed",
+      "last_check": "2025-01-23"
+    },
+    {
+      "audit_id": "AUD-005",
+      "category": "Maintenance",
+      "item": "Preventive maintenance schedule adherence",
+      "frequency": "Weekly",
+      "responsible": "Maintenance Lead",
+      "status": "In Progress",
+      "last_check": "2025-01-20"
+    },
+    {
+      "audit_id": "AUD-006",
+      "category": "Maintenance",
+      "item": "Spare parts inventory verified",
+      "frequency": "Monthly",
+      "responsible": "Maintenance Planner",
+      "status": "Completed",
+      "last_check": "2025-01-15"
+    },
+    {
+      "audit_id": "AUD-007",
+      "category": "Process",
+      "item": "Work instructions current version",
+      "frequency": "Monthly",
+      "responsible": "Process Engineer",
+      "status": "Completed",
+      "last_check": "2025-01-10"
+    },
+    {
+      "audit_id": "AUD-008",
+      "category": "Process",
+      "item": "SPC charts updated and reviewed",
+      "frequency": "Daily",
+      "responsible": "Line Operator",
+      "status": "Completed",
+      "last_check": "2025-01-23"
+    },
+    {
+      "audit_id": "AUD-009",
+      "category": "Environment",
+      "item": "5S workplace organization",
+      "frequency": "Weekly",
+      "responsible": "Team Lead",
+      "status": "Pending",
+      "last_check": "2025-01-16"
+    },
+    {
+      "audit_id": "AUD-010",
+      "category": "Environment",
+      "item": "Waste segregation compliance",
+      "frequency": "Daily",
+      "responsible": "All Personnel",
+      "status": "Completed",
+      "last_check": "2025-01-23"
+    }
+  ],
+  "compliance_targets": {
+    "safety_audit_completion": 100,
+    "quality_audit_completion": 95,
+    "maintenance_audit_completion": 90,
+    "process_audit_completion": 95,
+    "environment_audit_completion": 90
+  }
+}
